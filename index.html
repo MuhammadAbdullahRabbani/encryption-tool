@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Text Encryption Tool</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🔐 Text Encryption Tool</h1>
+        
+        <!-- Input Text Box -->
+        <div class="input-group">
+            <label>Enter Your Text:</label>
+            <textarea id="plainText" placeholder="Type your text here..."></textarea>
+        </div>
+
+        <!-- Dropdown to Select Encryption Method -->
+        <div class="input-group">
+            <label>Choose Encryption Method:</label>
+            <select id="encryptionMethod">
+                <option value="">-- Select Method --</option>
+                <option value="caesar">Caesar Cipher</option>
+                <option value="base64">Base64</option>
+                <option value="aes">AES Encryption</option>
+                <option value="sha256">SHA-256 Hash</option>
+            </select>
+        </div>
+
+        <!-- Buttons -->
+        <div class="button-group">
+            <button onclick="encryptText()">🔒 Encrypt</button>
+            <button onclick="decryptText()">🔓 Decrypt</button>
+            <button onclick="copyText()">📋 Copy Result</button>
+        </div>
+
+        <!-- Output Text Box -->
+        <div class="input-group">
+            <label>Result:</label>
+            <textarea id="resultText" placeholder="Encrypted text will appear here..." readonly></textarea>
+        </div>
+    </div>
+
+    <!-- Include CryptoJS Library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/crypto-js/4.1.1/crypto-js.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
